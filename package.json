@@ -1,0 +1,21 @@
+{
+  "name": "solid-vite-plugin-request-signal-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs",
+    "repro:fixed": "node repro.mjs --forward-signal"
+  },
+  "dependencies": {
+    "@solidjs/signals": "2.0.0-rc.18",
+    "@solidjs/web": "2.0.0-rc.18",
+    "solid-js": "2.0.0-rc.18"
+  },
+  "devDependencies": {
+    "@solidjs/vite-plugin": "3.0.0-next.51",
+    "vite": "8.2.1"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
